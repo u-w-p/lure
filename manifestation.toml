@@ -10,8 +10,8 @@ readme = "README.md"
 
 # both are optional here, pick what you want
 [project]
-csharp = "./Sulayre.Lure/Sulayre.Lure.csproj"
-godot = "./project/project.godot"
+csharp = "./scriptmod/Sulayre.Lure/Sulayre.Lure.csproj"
+godot = "./gd/project.godot"
 
 [[dependencies]]
 thunderstore_version = "NotNet-GDWeave-2.0.13"
